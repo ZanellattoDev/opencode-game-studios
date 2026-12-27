@@ -50,7 +50,7 @@ Também cria as junções sem espaços `C:/Users/Public/OpenCodeGameStudios` →
 
 ## Uso
 
-Selecione o agente primário **Game Studios** (ao lado do Orquestrador), ou use `@game-studios` / `/game-studios`. Para um fluxo específico, use `/prototype`, `/start`, `/setup-engine`, `/next-step` ou qualquer um dos 79 comandos.
+Selecione o agente primário **Game Studios** ou use `@game-studios` / `/game-studios`. Para um fluxo específico, use `/prototype`, `/start`, `/setup-engine`, `/next-step` ou qualquer um dos 79 comandos.
 
 Para código que toca APIs do Roblox, os agentes `roblox-*` exigem o MCP `roblox-studio` conectado e chamam `list_roblox_studios` → `list_roblox_skills`/`get_roblox_skill` → `get_best_practices` antes de escrever; se o Studio não estiver conectado, declaram que não foi observável.
 
